@@ -144,6 +144,6 @@ windows-10, windows-11, game-visuals, configuration
 
 <sub>FORTNITE · AIMBOT · ESP · RADAR · WINDOWS</sub>
 
-<sub>Last documentation refresh: 27 December 2026</sub>
+<sub>Last documentation refresh: 28 December 2026</sub>
 
 </div>
